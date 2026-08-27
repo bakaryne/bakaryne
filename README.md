@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Nene 👋
 
-<!--
-**bakaryne/bakaryne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **BI Engineer** working mainly with **Power BI, SQL Server and Python**.
 
-Here are some ideas to get you started:
+I build practical tools around enterprise BI, automation and semantic models — often starting from real problems I encounter while working with data systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔨 What I'm building
+
+### [PBIRS Mailer](https://github.com/bakaryne/pbirs-mailer)
+
+An open-source Python tool that automates **Power BI Report Server page captures and email delivery** using Playwright and Microsoft Edge.
+
+Built for environments where Power BI Report Server is part of the enterprise BI stack and automation needs to work with existing Windows authentication.
+
+## ✍️ Writing
+
+I write about **enterprise BI, Power BI, SQL Server, Python and automation**, sharing the engineering decisions and lessons behind the tools I build.
+
+**Medium:** [@nenesidibebakary](https://medium.com/@nenesidibebakary)
+
+## 🔎 Currently exploring
+
+* BI automation and developer tooling
+* Power BI semantic models
+* Python tooling for BI
+* Enterprise and on-premises BI architectures
+
+---
+
+**Building tools. Documenting the process. Sharing what I learn.**
